@@ -1,0 +1,7 @@
+*.pcap
+*.ova
+*.vdi
+*.iso
+*.zip
+.env
+*.key
